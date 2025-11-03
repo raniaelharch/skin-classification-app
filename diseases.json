@@ -1,0 +1,44 @@
+[
+  {
+    "label": "AKIEC",
+    "name": "Actinic Keratoses and Intraepithelial Carcinoma",
+    "description": "A potentially pre-cancerous skin lesion caused by sun damage.",
+    "recommendation": "Consult a dermatologist for a biopsy or treatment."
+  },
+  {
+    "label": "BCC",
+    "name": "Basal Cell Carcinoma",
+    "description": "The most common form of skin cancer. It grows slowly and rarely spreads.",
+    "recommendation": "Seek medical advice for removal or further evaluation."
+  },
+  {
+    "label": "BKL",
+    "name": "Benign Keratosis",
+    "description": "Non-cancerous skin growths such as seborrheic keratoses.",
+    "recommendation": "Usually harmless, but check with a doctor if it changes."
+  },
+  {
+    "label": "DF",
+    "name": "Dermatofibroma",
+    "description": "A benign skin nodule often found on the legs.",
+    "recommendation": "No treatment needed unless it causes discomfort."
+  },
+  {
+    "label": "MEL",
+    "name": "Melanoma",
+    "description": "A serious form of skin cancer that can spread rapidly.",
+    "recommendation": "Urgent medical consultation is recommended."
+  },
+  {
+    "label": "NV",
+    "name": "Melanocytic Nevus",
+    "description": "Common mole. Typically benign but should be monitored.",
+    "recommendation": "Monitor for changes in shape, color, or size. Regular skin checks advised."
+  },
+  {
+    "label": "VASC",
+    "name": "Vascular Lesion",
+    "description": "Includes angiomas and hemorrhages in the skin.",
+    "recommendation": "Most are harmless. Consult a specialist if painful or changing."
+  }
+]
